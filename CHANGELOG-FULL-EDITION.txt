@@ -1,0 +1,6 @@
+DARK WHISPER — UNIFIED EDITION
+
+- Integrated RYU DEVELOPER title branding and logo asset.
+- Added persistent in-game investigation journal.
+- Added unified 4-chapter campaign narrative/evidence/ending data.
+- Preserved the original Stage 01.1 playable foundation and loading artwork.

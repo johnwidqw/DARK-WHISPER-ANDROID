@@ -1,0 +1,13 @@
+DARK WHISPER — RYU DEVELOPER / UNIFIED EDITION
+
+Base: user-supplied DARK-WHISPER-FULL-EDITION-STAGE-01-1-HD-LOADING.zip
+Engine: Godot 4.3+
+Platform target: Android landscape
+
+Integrated in this archive:
+- Existing Chapter 01 playable foundation, mobile controls, monster pursuit, save/load and cinematic title.
+- RYU DEVELOPER splash/credit branding and scalable SVG logo.
+- Persistent in-game investigation journal for discovered Chapter 01 evidence.
+- Unified four-chapter campaign narrative/evidence/ending data resource.
+
+Not yet complete: playable 3D Chapter 02–04 levels, their puzzle/monster gameplay, final branching ending implementation, complete audio settings UI, and release QA. This is a source-development archive, not a finished commercial game or APK.

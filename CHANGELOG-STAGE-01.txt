@@ -1,0 +1,13 @@
+DARK WHISPER — STAGE 01.1 UPDATE
+
+NEW: CINEMATIC HD LOADING / TITLE SCREEN
+- Added custom 1600x900 abandoned-hospital artwork.
+- Added dark cinematic overlay, red accent lighting, story tagline and controls footer.
+- Added animated loading progress bar.
+- Start button unlocks after the intro loading sequence.
+- Artwork is stored locally; no internet connection is required.
+
+NOTE
+The loading progress is a presentation animation. Godot initializes the game scene before displaying it; this is not a real asset download progress indicator.
+
+Open project.godot in Godot 4.3+ to test. Android export requires matching export templates and SDK/JDK setup.
