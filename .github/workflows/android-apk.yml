@@ -74,8 +74,19 @@ jobs:
           unzip -q godot.zip -d godot-bin
           sudo install -m 0755 "godot-bin/Godot_v${GODOT_VERSION}_linux.x86_64" /usr/local/bin/godot
           wget -q "https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}/Godot_v${GODOT_VERSION}_export_templates.tpz" -O templates.tpz
-          mkdir -p "$HOME/.local/share/godot/export_templates/4.3.stable"
-          unzip -q templates.tpz -d "$HOME/.local/share/godot/export_templates/4.3.stable"
+          TEMPLATE_DIR="$HOME/.local/share/godot/export_templates/4.3.stable"
+          mkdir -p "$TEMPLATE_DIR"
+          mkdir -p templates-extracted
+          unzip -q templates.tpz -d templates-extracted
+
+          if [ -d templates-extracted/templates ]; then
+            cp -a templates-extracted/templates/. "$TEMPLATE_DIR/"
+          else
+            cp -a templates-extracted/. "$TEMPLATE_DIR/"
+          fi
+
+          test -f "$TEMPLATE_DIR/android_debug.apk"
+          test -f "$TEMPLATE_DIR/android_release.apk"
 
       - name: Configure Android environment for Godot
         run: |
